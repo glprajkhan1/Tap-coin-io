@@ -1,2 +1,0 @@
-# Tap-coin-io
-Tapcoinio
